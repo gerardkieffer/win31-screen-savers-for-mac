@@ -1,0 +1,13 @@
+Windows 3.1 screen savers for macOS 13 or later (Apple silicon and Intel)
+
+Install: double-click a .saver file, then choose it in System Settings under
+Screen Saver.
+
+These bundles are not notarized by Apple, so macOS may refuse to open them
+after a download. If it does, open System Settings > Privacy & Security and
+choose "Open Anyway", or remove the download flag in Terminal before
+installing (run this in the unzipped folder):
+
+    xattr -dr com.apple.quarantine .
+
+Remove: delete the .saver file from ~/Library/Screen Savers.
