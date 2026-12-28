@@ -31,8 +31,8 @@ for name in Starfield Mystify FlyingWindows Marquee; do
     <key>CFBundleIdentifier</key><string>local.win31.$lower</string>
     <key>CFBundleExecutable</key><string>$name</string>
     <key>CFBundlePackageType</key><string>BNDL</string>
-    <key>CFBundleShortVersionString</key><string>1.0</string>
-    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.0.1</string>
+    <key>CFBundleVersion</key><string>2</string>
     <key>LSMinimumSystemVersion</key><string>13.0</string>
     <key>NSPrincipalClass</key><string>${name}SaverView</string>
 </dict>
