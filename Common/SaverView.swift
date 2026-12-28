@@ -33,8 +33,14 @@ class SaverView: ScreenSaverView {
         }
     }
 
+    /// The System Settings thumbnail is 296 x 184 points. The size has to tell it
+    /// apart from a real run, because the host reports isPreview as true for both.
+    private var isThumbnail: Bool {
+        bounds.width <= 400 || bounds.height <= 300
+    }
+
     @objc private func hostWillStop() {
-        if !isPreview { exit(0) }
+        if !isThumbnail { exit(0) }
     }
 
     /// Overridden by each saver.

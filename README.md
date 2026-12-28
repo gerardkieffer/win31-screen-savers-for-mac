@@ -1,6 +1,6 @@
 # Windows 3.1 screen savers for macOS
 
-Starfield, Mystify, Flying Windows and Marquee as native macOS screen savers, written in Swift. The behavior follows the original Windows 3.1 screen saver source code.
+Starfield, Mystify, Flying Windows and Marquee as native macOS screen savers, written in Swift. The behavior follows the original Windows 3.1 screen savers.
 
 This is an unofficial project, not affiliated with or endorsed by Microsoft. Windows and the Windows logo are trademarks of Microsoft.
 
@@ -37,6 +37,7 @@ The movement, bouncing, color fading, random number generator, default settings 
 ## Different from the originals
 
 - They draw on an emulated screen 480 lines high, scaled up to yours, at the 18.2 Hz of a Windows timer.
+- On a portrait display, Starfield and Flying Windows fill the whole height. The original code assumes a landscape screen.
 - No password or Help buttons, since macOS handles locking.
 - No "Clear Screen" option in Mystify, which drew over the desktop when it was off.
 - Starfield's self-adjusting timer (for slow PCs) is gone.

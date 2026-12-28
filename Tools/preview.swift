@@ -51,10 +51,8 @@ default:
     window.contentView = view
     window.center()
     window.makeKeyAndOrderFront(nil)
+    // Starts the view's own timer, which calls animateOneFrame().
     view.startAnimation()
-    Timer.scheduledTimer(withTimeInterval: view.animationTimeInterval, repeats: true) { _ in
-        view.animateOneFrame()
-    }
     app.activate(ignoringOtherApps: true)
     app.run()
 }

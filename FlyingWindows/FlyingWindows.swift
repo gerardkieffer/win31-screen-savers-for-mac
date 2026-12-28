@@ -84,8 +84,9 @@ struct FlyingWindowsSimulation: Simulation {
 
     private mutating func createStar(_ index: Int) {
         stars[index].x = random.zero(width) - width / 2
-        // The original also uses the screen *width* for y.
-        stars[index].y = random.zero(width) - height / 2
+        // The original also uses the screen *width* for y, which would leave the
+        // bottom of a portrait display empty.
+        stars[index].y = random.zero(max(width, height)) - height / 2
         stars[index].z = Self.depth
         // Palette entries 1 to 14: never black or white.
         stars[index].color = WindowsPalette.pixel(random.zero(14) + 1)
